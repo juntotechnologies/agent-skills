@@ -1,6 +1,6 @@
-# PR planned: Adopt MIT + NO CLAUDE for agent-skills
+# PR 67: Adopt MIT + NO CLAUDE for agent-skills
 
-Status: planned
+Status: underway
 
 Branch: `chore/mitnc-license`
 
@@ -11,7 +11,7 @@ Apply MITNC-1.0 to Junto's work in this archived repository. Restore archive sta
 ## Implementation Checklist
 
 - [x] Replace the root license and keep the Junto copyright notice.
-- [ ] Run the license check and repository tests on the PR head.
+- [x] Run the license check and repository tests on the PR head.
 
 ## Smoke Tests
 

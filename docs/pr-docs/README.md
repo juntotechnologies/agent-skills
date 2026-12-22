@@ -4,7 +4,7 @@
 
 | Doc | Description |
 |-----|-------------|
-| [Adopt MIT + NO CLAUDE for project code](./planned-mitnc-license.md) | Relicense project code. |
+| [PR 67: Adopt MIT + NO CLAUDE for project code](./67-mitnc-license.md) | Relicense project code. |
 | [PR 63: Tool errors get a gate or a waiver, enforced by `ops faults`](./63-fault-loop-rule.md) | Shaun, 2026-11-03: an agent hit several tool errors in 1 turn, retried each by hand, patched no gate. |
 
 ## Archive
